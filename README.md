@@ -1,0 +1,2 @@
+# cdn
+Image CDN Storage
